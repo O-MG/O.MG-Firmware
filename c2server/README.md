@@ -1,4 +1,4 @@
-# O.MG C2 Server v4
+# O.MG C2 Server v4.1
 
 The server retains the encrypted C2 protocol used by the firmware and serves
 the shared v4 WebUI through a byte-preserving administration API.

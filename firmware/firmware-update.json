@@ -1,6 +1,6 @@
 {
-  "build": "261108",
-  "commit": "dbea4a42",
+  "build": "261203",
+  "commit": "553e84ed",
   "format": "omg-websocket-update-v2",
   "images": {
     "application": {
@@ -10,12 +10,12 @@
         "python",
         "webflasher"
       ],
-      "crc32": "d9c37b96",
+      "crc32": "9058a05f",
       "file": "image.elf-0x10000.bin",
-      "md5": "541433a24664d7b3db0979082138079b",
+      "md5": "e3a2ff84627c53e9779f61b9361278fa",
       "sectors": 98,
-      "sha256": "a6683e2d918212df791ca643f690968b656ae5b3aca2f4ad10a6b22535299f14",
-      "size": 399984,
+      "sha256": "86eb315fe1b608f5bc13e453ab8640a88512eb0a441bb97eedc3b00d9cb60601",
+      "size": 399312,
       "stage": "0x110000",
       "target": "0x10000"
     },
@@ -26,12 +26,12 @@
         "python",
         "webflasher"
       ],
-      "crc32": "e62c4bac",
+      "crc32": "0d50f865",
       "file": "image.elf-0x00000.bin",
-      "md5": "2d62e2e53737642c0f06630b6a71b4a0",
+      "md5": "896d9898379dea2ef98c1fa2f0732150",
       "sectors": 14,
-      "sha256": "07c734a107698d1f8b4706971613c78444a7d4b3802e0c10604878518af3fe5c",
-      "size": 54992,
+      "sha256": "d2da36a3ee5ca825caf650c4837af30b9e36354fb6e751bc1886d7fd1833697d",
+      "size": 54784,
       "stage": "0x100000",
       "target": "0x00000"
     },
@@ -42,12 +42,12 @@
         "python",
         "webflasher"
       ],
-      "crc32": "4a413970",
+      "crc32": "82624091",
       "file": "page.mpfs",
-      "md5": "7b6332f6f4ac9850c8a855be7c407a66",
+      "md5": "d6da784637fae8451e45b41c2e84777b",
       "sectors": 43,
-      "sha256": "5f0959fc42305d44e297f6cc8ed55927657de7d242a350004447f1d2e2df52b6",
-      "size": 175616,
+      "sha256": "5b957332b469f0e1099d423169ba7bfb06553e282f8c28c13514aa3a96c3440c",
+      "size": 176128,
       "stage": "0x180000",
       "target": "0x80000"
     }
@@ -120,5 +120,5 @@
     "ofat-user-data"
   ],
   "sector_size": 4096,
-  "version": "4.0.0.1"
+  "version": "4.0.0.334"
 }
